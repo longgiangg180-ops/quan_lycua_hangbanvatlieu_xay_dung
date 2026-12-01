@@ -12,14 +12,14 @@
                              Padding="20,30"
                              Spacing="20">
 
-            <Label Text="VLXD MANAGER"
+            <Label Text="QUẢN LÝ CỬA HÀNG"
                    FontSize="20"
                    FontAttributes="Bold"
                    TextColor="White"
                    HorizontalOptions="Center"/>
 
-            <Label Text="QUẢN LÝ CỬA HÀNG"
-                   FontSize="11"
+            <Label Text="VẬT LIỆU XÂY DỰNG"
+                   FontSize="15"
                    TextColor="#BFDBFE"
                    HorizontalOptions="Center"/>
 
@@ -106,7 +106,7 @@
                                 Padding="5"
                                 StrokeShape="RoundRectangle 14">
 
-                            <Image Source="anhcuahang.jpg"
+                            <Image Source="anhcuahang.png"
                                    HeightRequest="220"
                                    Aspect="AspectFill"
                                    HorizontalOptions="Fill"
